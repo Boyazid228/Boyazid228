@@ -1,38 +1,83 @@
-# 👋 Hi, I'm Boyazid Babamurotov!  
+# Hi, I'm Boyazid Babamurotov 
 
-🎓 **Software Engineering Student** at Hanyang University, South Korea  
-💻 **Back-End & Full-Stack Developer** | React Native Enthusiast  
-
----
-
-## 🚀 About Me  
-I'm a **highly motivated Software Engineer** with experience in **backend development, full-stack web applications**, and **mobile app development**. I love building **scalable solutions**, learning **new technologies**, and working in dynamic environments.  
-
-🛠 **Tech Stack:**  
-- **Languages:** Python, Java, PHP, JavaScript, C++  
-- **Web Technologies:** Django, Laravel, HTML, CSS, jQuery  
-- **Databases:** SQL  
-- **Mobile Development:** React Native  
-- **Other:** Git, REST API  
+B.S. in Computer Science @ Hanyang University ERICA (Expected Aug. 2026)  
+🇰🇷 Studying in South Korea  
+☁️ Interested in Cloud Computing, Distributed Systems, and Backend Engineering
 
 ---
 
-## 🔥 My Projects  
-### 📱 **Mobile E-Commerce Application**  
-- **Frontend:** React Native  
-- **Backend:** Django REST Framework  
-- **Features:** User authentication, product listings, smooth UI/UX  
+## About Me
 
-### 🌐 **More Projects**  
-Check out my repositories for more exciting projects! 🚀  
+I'm a Computer Science student with practical experience in backend development and real-time web applications.
 
----
+My interests include:
 
-## 📫 Contact Me  
-📧 Email: boyazid@hanyang.ac.kr  
-🌍 Location: Ansan, South Korea  
-🔗 [LinkedIn](#) | [GitHub](#)  
+- Cloud Computing
+- Distributed Systems
+- Backend Architecture
+- Scalable Web Services
+- Software Engineering
+
+I enjoy building reliable backend systems and learning how modern cloud platforms and distributed infrastructures work.
 
 ---
 
-⭐ **If you like my work, don't forget to star my projects!** ⭐  
+## Technical Skills
+
+### Languages
+
+- Python
+- Java
+- PHP
+- JavaScript
+
+### Backend
+
+- Django
+- Django REST Framework
+- Laravel
+- REST API
+- Django Channels
+- WebSocket
+
+### Cloud & Infrastructure
+
+- Redis
+- Linux
+- Uvicorn
+- Git
+
+### Frontend
+
+- HTML
+- CSS
+- JavaScript
+- jQuery
+- React Native
+
+---
+
+## Education
+
+**Hanyang University ERICA**
+
+B.S. in Computer Science
+
+Expected Graduation: **August 2026**
+
+---
+
+## Contact
+
+📧 boyazid@hanyang.ac.kr
+
+---
+
+## Research Interests
+
+- Cloud Computing
+- Distributed Systems
+- Service Computing
+- Backend Systems
+- Platform Engineering
+
