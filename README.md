@@ -23,6 +23,7 @@ since then I've been focused on building services that stay reliable when people
 |---|---|---|
 | [Saboteur API](https://github.com/Boyazid228/saboteur_api) | Real-time multiplayer board game backend with a custom game engine and path-validation algorithm | Django Channels, WebSocket, Redis |
 | [Coupon App Backend](https://github.com/Boyazid228/coupon-app-backend) | REST API for a coupon platform: JWT auth, multilingual content, orders, reviews, AI sales analytics | Django REST Framework, JWT, Ollama (Llama 3) |
+| [Serverless AI Content Publisher](https://github.com/Boyazid228/serverless-ai-content-publisher) | Scheduled pipeline that generates blog articles with the OpenAI API and auto-publishes them to Google Blogger | AWS Lambda, EventBridge, OpenAI API |
 | [Seller Dashboard](https://github.com/Boyazid228/seller_dashboard) | Merchant dashboard for stores, coupons, orders and AI-generated sales reports | React |
 | [Coupon App (Mobile)](https://github.com/Boyazid228/coupon_app_sdk53) | Cross-platform mobile client for the coupon platform | React Native, Expo |
 | [US Road Disaster Risk Analysis](https://github.com/Boyazid228/road-disaster-risk-analysis) | Team data science project scoring road vulnerability to weather disasters | Python, GeoPandas, OSMnx |
