@@ -21,6 +21,8 @@ since then I've been focused on building services that stay reliable when people
 
 | Project | Description | Stack |
 |---|---|---|
+| [DocAgent](https://github.com/Boyazid228/docagent) | RAG Q&A over internal documents (PDF, DOCX) with page-level citations; compared 3 embedding models for Korean; load-tested with k6 and raised throughput 11.0 → 31.3 RPS (p95 1.95 → 0.83 s) via dynamic batching | FastAPI, PostgreSQL + pgvector, bge-m3, Ollama, Docker, k6 |
+| [Naver Pay Integration](https://github.com/Boyazid228/naver_pay) · [demo](https://naver-pay.onrender.com) | My Naver Pay part of a team payments service: one-time payments with amount check, full / partial refunds, subscriptions, idempotency keys against double charges, mock Naver Pay server with fault injection | TypeScript, NestJS, TypeORM, PostgreSQL, Docker, Grafana, Sentry |
 | [Saboteur API](https://github.com/Boyazid228/saboteur_api) | Real-time multiplayer board game backend with a custom game engine and path-validation algorithm | Django Channels, WebSocket, Redis |
 | [Coupon App Backend](https://github.com/Boyazid228/coupon-app-backend) | REST API for a coupon platform: JWT auth, multilingual content, orders, reviews, AI sales analytics | Django REST Framework, JWT, Ollama (Llama 3) |
 | [Serverless AI Content Publisher](https://github.com/Boyazid228/serverless-ai-content-publisher) | Scheduled pipeline that generates blog articles with the OpenAI API and auto-publishes them to Google Blogger | AWS Lambda, EventBridge, OpenAI API |
@@ -42,11 +44,11 @@ since then I've been focused on building services that stay reliable when people
 
 ## Tech Stack
 
-**Languages:** Python · PHP · JavaScript · Java  
-**Backend:** Django · Django REST Framework · FastAPI · Laravel · Django Channels · WebSocket  
-**Databases:** PostgreSQL · MySQL · Redis  
-**AI / LLM:** OpenAI API · Ollama (Llama 3) · prompt design for analytics reports  
-**Cloud & DevOps:** AWS Lambda · EventBridge · Linux · Git  
+**Languages:** Python · TypeScript · PHP · JavaScript · Java  
+**Backend:** Django · Django REST Framework · FastAPI · NestJS · Laravel · Django Channels · WebSocket  
+**Databases:** PostgreSQL (pgvector) · MySQL · Redis  
+**AI / LLM:** RAG · embeddings (bge-m3) · OpenAI API · Ollama (Llama 3, EXAONE)  
+**Cloud & DevOps:** Docker · Grafana · Sentry · k6 · AWS Lambda · EventBridge · Linux · Git  
 **Frontend:** React · React Native · HTML / CSS
 
 ---
